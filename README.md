@@ -1,28 +1,29 @@
-# Dynasty-Warriors-8-XL---Battlefield-Reborn-Army---AI-Overhaul---Massive-Battle
-Reforge DW8 XL with personal armies, Story Mode bodyguards, tactical commands, gate reinforcements and more reactive AI. Features morale-based replenishment, rebalanced offscreen battles, expanded NPC activity and display options, plus returning Ambition Duels. Customize your experience with a sample tool.
+Reborn Army: Conquest
+Update 1.2.03
 
-Battlefield Reborn Army — Compatibility Guide
+One unified tool for the supported English, Japanese, Traditional Chinese and Simplified Chinese editions of DYNASTY WARRIORS 8: Xtreme Legends Complete Edition.
 
-English & Japanese Compatibility Update
+This update includes the latest gameplay features, power auras, green healing flames and localized custom notifications.
 
-The user tool now includes compatibility profiles for both the English and Japanese game builds in one package. Use Check Compatibility to detect your version and check whether it is supported.
+How to activate the mod
+1. Close the game and the previous tool before updating.
+2. Extract the entire ZIP archive. Keep the runtime and native_profiles folders alongside DW8ArmyAI.exe.
+3. Start the game and remain at the main menu.
+4. Launch DW8ArmyAI.exe.
+5. If necessary, browse to the Launch.exe that actually runs your game.
+6. Click Check Compatibility. The tool identifies the appropriate language profile.
+7. Click Install Compatibility if offered. This step requires your confirmation; checking compatibility alone does not install the profile.
+8. Select your preferred options, then press Start. A green connection indicator confirms that the tool has connected successfully.
+9. Begin a new battle so features that activate during loading can initialize correctly.
+Additional information
+- The Chinese profile supports both Traditional and Simplified Chinese. The compatibility result may display Traditional Chinese version for either edition.
+- Select either Battlefield Reinforcements 10 plt or 30 plt; these options cannot run together.
+- Apply Settings updates an active session. Save Settings remembers your selections but does not activate the mod.
+- Click the ? buttons for explanations of each section.
+- Run only one Army & AI tool instance at a time.
+If compatibility fails or the indicator remains red, use Copy Result and Save Diagnostic Report, then send me the results.
 
-How to use
-1. Extract the entire ZIP into a folder. Keep all included files together.
-
-2. Launch the game, then open the tool.
-
-3. Click Check Compatibility. The tool identifies the game language and displays the compatibility result.
-
-4. If a compatibility installation is offered, click Install Compatibility and wait until it finishes.
-
-5. Select your options and click Start. A green connection indicator confirms that the tool connected successfully.
-
-6. Use Apply Settings to apply further changes while connected.
-
-If compatibility remains red, export the diagnostic report and send it to me on Discord: arcaraziel. English and Japanese support covers the verified builds; other builds may require an additional compatibility profile.
-
-For questions, compatibility reports, or feedback, contact me on Discord at arcaraziel. Thanks to everyone who reported a different build and helped me track down the issue.
+Discord: arcaraziel
 
 📢 Why This Mod Is Now Available on GitHub
 
@@ -34,49 +35,11 @@ Rather than keeping the community waiting indefinitely, I have decided to publis
 
 Thank you to everyone who has shown interest, provided feedback, and supported this project. Your enthusiasm is what keeps me developing and improving it.
 
-⚠️ IMPORTANT ANNOUNCEMENT — UPCOMING HARDCORE UPDATE
 
-I am currently working on a major update that will introduce two additional difficulty modes: HARDCORE and HARDCORE+.
-
-These new modes are specifically designed for the endgame experience, giving greater importance to high character levels, advanced equipment, and fully developed warriors.
-
-The goal is to make maximum-level characters truly meaningful by introducing significantly more challenging battles, stronger enemies, and a greater need for tactical combat.
-
-HARDCORE will offer a substantial increase in difficulty for experienced players.
-
-HARDCORE+ will take the challenge even further, targeting players who have reached the highest levels and want to push their characters, equipment, and combat skills to their limits.
-
-Both modes aim to extend the game's longevity and provide a rewarding challenge beyond the original endgame.
-
-This update is currently in development. More information will be shared as development progresses.
-
-Thank you for your patience and continued support!
 
 — Arcaraziel
 
-Description
-Bring a new tactical dimension to Dynasty Warriors 8: Xtreme Legends Complete Edition.
-This mod expands the role of your army, bodyguards and battlefield orders. Command personal squads, send bodyguards to different parts of the map, defend important positions and receive reinforcements through native gates. Changes to NPC behavior and offscreen battle calculations make troop numbers, positioning and support more relevant to the outcome of a fight.
-It also adds new options for Ambition Mode, including returning Duel battles after collecting all 20 camp symbols, configurable material rewards and longer battles.
-The mod runs through a standalone tool and applies its changes to the running game’s memory. It does not replace or directly edit the original game files.
-This is my first major mod, and I only started developing recently. Constructive criticism, suggestions and comments are very welcome. I apologize if you encounter bugs: I am still learning, and your feedback will help me improve the project.
 
-Installation instructions
-Download the archive and extract the entire folder to a location of your choice.
-Keep DW8ArmyAI.exe, the runtime folder and all accompanying files together. Do not move the executable by itself.
-Start the game normally.
-Open DW8ArmyAI.exe.
-Run.cmd
-is an alternative launcher; you do not need to use both.
-Use Browse to select the executable that actually runs your game. This is usually
-Launch.exe
-. The selected path is saved automatically.
-Choose your options. Click the “?” button beside each section to read its explanations.
-Press Save Settings to remember your preferences for future launches.
-Press Start to connect the tool to the running game. Enter a new battle for features that modify battle initialization.
-While connected, Apply Settings applies your current selections to the game. Save Settings remembers them for the next launch; saving alone does not activate the mod.
-Press Stop before closing or switching to another version of the tool. Troops, orders and other effects already created during a battle may remain until that battle ends.
-No mod manager, Cheat Engine or separate Python installation is required. The necessary runtime is included.
 
 Main features
 Your personal army
@@ -129,6 +92,65 @@ Fog Distance 100000 extends verified distance calculations under the supported g
 Request-budget values are not counts of simultaneously visible soldiers. These options do not expand the native engine pools. The engine can still limit which NPCs are active or rendered.
 Saved preferences and built-in help
 The public tool includes a saved executable selector, Save Settings, clear status messages and a separate help window for each section. Developer scan/check controls and the debug panel are omitted.
+New features in Update 1.2.03
+Siege Base
+A strategic objective for Ambition Mode that replaces the Call Base’s regular reinforcements with sustained fire-arrow barrages.
+- The controlling army receives a 25% morale bonus.
+- Barrages target two hostile bases and move to new targets as those bases are captured.
+- When no other bases remain, the barrage advances toward the enemy commander’s position.
+- Fire arrows cause real damage, with visible effects when the player is nearby.
+- Targeted siege weapons can be destroyed after two minutes of continuous bombardment.
+- Queued notifications announce ownership and captures, with the appropriate notification sounds.
+Available in Subjugation, Great Battle, Mock Battle and Duel. Xuchang and Chang’an are excluded because of their enclosed environments.
+Officers Count KO
+Bodyguards and enemy officers become stronger through their performance during battle.
+- KO credit includes their group’s kills: one soldier counts as 1 KO, while one defeated officer counts as 50 KO.
+- Nearby friendly troops can contribute to their progression. Bodyguards near the player also receive 40% credit for nearby player kills.
+- Every 100 KO adds 10 soldiers’ worth of strength in offscreen combat, with continued progression beyond the final onscreen tier.
+- Native notification banners announce KO milestones and power increases.
+Onscreen bonuses increase attack, defense and effective HP:
+Mode	First tier: +25%	Second tier: +50%	Final tier: +100%
+Ambition	100 KO	200 KO	400 KO
+Story and Free	200 KO	400 KO	500 KO
+
+
+The first two tiers display a fire aura. The final tier adds red electricity.
+
+In Story Mode, Unit Commanders receive both onscreen and offscreen progression; Assault Captains receive offscreen progression only.
+Enemy Commander Offscreen Death
+An optional setting for Ambition Mode that allows allied officers and troops to defeat the enemy commander outside the player’s camera view.
+
+The commander receives up to 50% additional resistance, which decreases when outnumbered. This makes surrounding the commander and coordinating allied attacks a viable way to win while the player handles another front.
+Battlefield Reinforcements — 10 plt and 30 plt
+Create reinforcement bases and build an army that fights across the battlefield.
+- Press the top-row 4 key to establish an allied base.
+- Begin with one available checkpoint and earn additional capacity or reserves every 400 player KO.
+- Each faction can maintain up to three active reinforcement bases.
+- Bases have a 30-member shield garrison, including their Base Captain Assault.
+- Reinforcement platoons pursue hostile objectives and continue fighting independently after their originating base is destroyed.
+- Minimap triangles identify allied and enemy checkpoints.
+- Nearby allied bases provide emergency healing up to 25% of maximum HP, indicated by green flames.
+10 plt: Each base supports up to 10 mobile platoons. In Ambition, each faction requests one platoon every 10 battle seconds.
+
+30 plt: In Ambition, each base supports up to 30 mobile platoons. Allied reinforcements still request one platoon every 10 seconds, while enemy reinforcements can request up to 10 platoons per wave across their active bases.
+
+Story and Free Mode retain the 10-platoon limit per base with either option. Enemy-created reinforcement bases are exclusive to Ambition.
+
+Choose either 10 plt or 30 plt — the two options are mutually exclusive.
+
+Tactical Skills Offscreen
+Makes Ambush, Fire Attack and Venom Trap affect combat outside the player’s camera in Free and Ambition Mode.
+- Ambush: immediately reduces enemy offensive effectiveness by up to 15%, gradually fading during its remaining duration.
+- Fire Attack: progressively weakens exposed enemy formations, reaching up to 20% reduced effectiveness after approximately 10 seconds of continuous exposure.
+- Venom Trap: progressively weakens exposed formations, reaching up to 15% reduced effectiveness after approximately 15 seconds.
+These effects influence the ongoing battle. Troops and officers still need to fight to defeat the weakened enemy.
+
+Combine your bodyguards’ skills strategically:
+- Ambush + Fire Attack: Ambush provides immediate disruption while Fire Attack builds its effect. As Ambush fades, the stronger fire penalty can take over, creating an opportunity for your troops to counterattack.
+- Ambush + Venom Trap: Ambush provides immediate weakening while poison develops, maintaining pressure on enemy formations during a prolonged engagement.
+For each formation, the strongest active penalty applies. The percentages are not added together: the advantage comes from timing, overlapping coverage and supporting your troops while the enemy is weakened.
+
+Repeated applications of the same skill have diminishing effectiveness, encouraging coordinated skill combinations instead of repeatedly using one ability.
 
 Requirements
 Windows 10 or Windows 11, 64-bit. The included runtime does not support 32-bit Windows.
